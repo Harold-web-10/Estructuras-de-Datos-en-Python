@@ -91,6 +91,6 @@ python3 modulo1_listas/reto_listas.py
 
 No se requieren dependencias externas; todos los ejemplos usan únicamente la biblioteca estándar de Python.
 
-## Reflexión personal del aprendizaje
+## Reflexión personal 
 
 Desarrollar este proyecto permitió comprender de forma práctica en qué se diferencian las estructuras de datos de Python y, sobre todo, **cuándo usar cada una**. Antes de esta actividad tendía a resolver casi todo con listas; ahora es más claro que una tupla comunica mejor la intención cuando los datos no deben cambiar, que un diccionario es la forma natural de modelar entidades con atributos, que un conjunto simplifica enormemente problemas de duplicados y comparación entre grupos, y que las comprehensions permiten escribir soluciones más cortas y legibles una vez se entiende bien la lógica de filtrado y transformación que hay detrás. El reto que más aportó fue el de comprehensions, porque obligó a combinar varias estructuras (listas, diccionarios y conjuntos) en un mismo problema, reforzando la idea de que en la práctica estas estructuras no se usan de forma aislada, sino combinadas según la necesidad del problema.
